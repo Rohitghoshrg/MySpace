@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=MySpace%20%F0%9F%8C%8C&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Your%20Space%20%C2%B7%20Your%20Memories%20%C2%B7%20Your%20Control&descSize=17&descAlignY=72" alt="MySpace 🌌"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:41295A,50:2F0743,100:6A11CB&height=170&section=header&text=MySpace%20%F0%9F%8C%8C&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Your%20Space%20%C2%B7%20Your%20Memories%20%C2%B7%20Your%20Control&descSize=17&descAlignY=72" alt="MySpace "/>
 </p>
 
 
@@ -75,7 +75,7 @@ Deployed on **Vercel** (free Hobby plan). Set the same environment variables in 
 
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -83,5 +83,5 @@ Deployed on **Vercel** (free Hobby plan). Set the same environment variables in 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:41295A,50:2F0743,100:6A11CB&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
